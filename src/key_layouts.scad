@@ -18,3 +18,5 @@ include <layouts/dactyl_manuform/4x6.scad>
 include <layouts/dactyl_manuform/4x6_legends.scad>
 
 include <layouts/plate.scad>
+
+include <layouts/75_percent/spanish_ansi.scad>
